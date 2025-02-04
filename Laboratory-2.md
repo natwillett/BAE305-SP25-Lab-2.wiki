@@ -1,6 +1,6 @@
-# Laboratory Report for Lab 1 of BAE305 Spring 2024
-# Lab 1 – Well-Equipped
-* By: 
+# Laboratory Report for Lab 2 of BAE305 Spring 2025
+# Lab 2 – Well-Equipped
+* By: Abbie Davidson and Natalie Willett
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
