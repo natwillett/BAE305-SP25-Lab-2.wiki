@@ -11,26 +11,40 @@ List materials used in the lab (not the testing equipment, but that used to buil
 4 Resistors, 4 Capacitors
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
-
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
-*Caption goes here*
-
-Or perhaps a nicer smaller, centered image like this (using html):
+Objective 1 Steps:
+1. We built the circuit shown in the image below. The circuit included 3 resistors (1 k&Omega;, 2.2k&Omega;, and 5.1k&Omega;) and two wires. The resistors were in this order in series. The layout of our board is shown below in Figure 2.
+- We pushed all components as far down into the protoboard as possible. This made soldering in the next step easier. 
 <p align="center">
-<img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Soldered%20board.JPG">
 </p>
 <p align="center">
-  <em>Caption goes here too</em>
+  <em>Figure 2: Protoboard before soldering</em>
 </p>
 
+2. We soldered the resistors to a solder protoboard.
+- We set the temperature of the soldering iron to 525 &deg;C.
+- We tinned the soldering iron. This is shown in Figure 3 below. 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Finding%20spot%20on%20solder.jpg">
+</p>
+<p align="center">
+  <em>Figure 3: Tinning the soldering iron</em>
+</p>
+- We made contact with the side of the soldering iron and the component to be soldered, waiting a couple of seconds for the wire to heat up. 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Heating%20up%20resistor.jpg">
+</p>
+<p align="center">
+  <em>Figure 4: Heating up the component wires</em>
+</p>
+- We then fed some solder in, and melted enough for the bead to drop around the wire. Below is a picture.
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Feeding%20wire%20to%20solder.jpg">
+</p>
+<p align="center">
+  <em>Figure 5: Feeding solder in to the soldering iron</em>
+</p>
+- If the soldering iron has built up solder on it, we used the sponge at the base of the soldering station to wipe off the soldering iron.
 
 # Test Equipment
 1. Fluke 87 V DMM
