@@ -1,27 +1,31 @@
-# Laboratory Report for Lab 1 of BAE305 Spring 2025
-# Lab 2 – Well-Equipped
+# Laboratory Report for Lab 2 of BAE305 Spring 2025
+# Lab 2 – For Good Measure: Basic Circuits
 * By: Abbie Davidson and Natalie Willett
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The objective of this week’s lab was to learn how to solder components onto a protoboard and validate laws and theorems that apply to circuits. To practice soldering, we constructed a simple series circuit that we then fused to the protoboard using the soldering station. We then measured the voltage drop through each resistor in our circuit to validify Kirchhoff's Voltage Law. Then, we built a circuit on a breadboard with series and parallel resistors. We used current and voltage measurements to validate Kirchhoff's Voltage Law, validate Kichhoff’s Current Law, and apply Thevenin’s and superposition theorems. Finally, we created a repository in GitHub to store the lab reports in a wiki. WHAT DID WE LEARN
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+8 Resistors (1k&Omega;, 2.2k&Omega; (2), 5.1k&Omega;, 4.7k&Omega;, 6.8k&Omega;, 15k&Omega; 220k&Omega;), Small piece of solder, solder protoboard
 
 # Assembly Procedures
-Objective 1 Steps:
-1. We built the circuit shown in the image below. The circuit included 3 resistors (1 k&Omega;, 2.2k&Omega;, and 5.1k&Omega;) and two wires. The resistors were in this order in series. The layout of our board is shown below in Figure 2.
+1. We built the circuit shown in Figure 1 below. The circuit included 3 resistors (1 k&Omega;, 2.2k&Omega;, and 5.1k&Omega;) and two wires. This circuit was built on a solder protoboard. The resistors were in this order in series. The layout of our board is shown below in Figure 2.
 - We pushed all components as far down into the protoboard as possible. This made soldering in the next step easier. 
+<p align="center">
+<img width=50% src="INSERT LINK">
+</p>
+<p align="center">
+  <em>Figure 1: Circuit Diagram for Objective 1 Circuit</em>
+</p>
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Soldered%20board.JPG">
 </p>
 <p align="center">
   <em>Figure 2: Protoboard before soldering</em>
 </p>
-
-2. We soldered the resistors to a solder protoboard.
+2. We soldered the resistors and two wires to a solder protoboard.
 - We set the temperature of the soldering iron to 525 &deg;C.
 - We tinned the soldering iron. This is shown in Figure 3 below. 
 <p align="center">
@@ -45,42 +49,90 @@ Objective 1 Steps:
   <em>Figure 5: Feeding solder in to the soldering iron</em>
 </p>
 - If the soldering iron has built up solder on it, we used the sponge at the base of the soldering station to wipe off the soldering iron.
+3. Connect the DC power supply to the open wire ends on the circuit. 
+4. Use the DMM to measure the voltage drop across each resistor. 
+5. Use the DMM to measure the current in the circuit. 
+6. We built the circuit shown in Figure 7 below. The circuit included 5 resistors (4.7k&Omega;, 6.8k&Omega;, 15k&Omega;, 220k&Omega;, and 2.2k&Omega;) and two wires. 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Circuit%20Diagram%202.png">
+</p>
+<p align="center">
+  <em>Figure 7: Circuit diagram 2</em>
+</p>
+7. Connect the circuit shown above to the DC power supply. This connection is shown in Figure 8 below.
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Parallel%20circuit.JPG">
+</p>
+<p align="center">
+  <em>Figure 8: Circuit 2 connected to power</em>
+</p>
+8. Measure the current through all the resistors in the circuit.
+- to measure the current, the ammeter was placed in series with the circuit element. To do this, we removed one leg of the resistor and connected our DMM to that leg and in the spot where the resistor was initially connected. 
+9. Measure the voltage across all the resistors in the circuit. 
+- to do this, the voltmeter was placed in parallel with the circuit element. 
+10. Remove R<sub>5</sub> (2.2k&Omega;) from the circuit. 
+11. Use the DMM to measure I<sub>N</sub>. 
+-to measure I<sub>N</sub>, connect the DMM to the terminals of R<sub>4</sub> (220k&Omega;).
+12. We 
 
 # Test Equipment
 1. Fluke 87 V DMM
-2. Oscilloscope Tektronix TS2012
-3. Function Generator
-4. Power Supply
+2. DC Power Supply
+3. Soldering station
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
-
+1. To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
+2. To measure the capacitance of the capacitor we used the DMM in mode X.
+1. To verify the resistor values, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of a resistor. This is shown in Figure X below.
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Measuring%20resistors.JPG">
+</p>
+<p align="center">
+  <em>Figure X: Verifying resistance values</em>
+</p>
+2. To measure the voltage drop across each resistor in Objective 2, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with the component we were trying to measure. 
+3. To measure the current in the circuit, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps.
+- to measure the current going through a component, we connected the ammeter (or DMM) in series with the component. This means we had to interrupt the flow of the circuit, so we disconnected one of the clamps connecting the power supply to the wire and connected our DMM to the wire and the other clamp we disconnected from the power supply. This is shown in Figure X below. 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Connecting%20solder%20board%20to%20power%20supply.JPG">
+</p>
+<p align="center">
+  <em>Figure X: Measuring current in the series circuit</em>
+</p>
+4. 
 
 # Test Results
-The results obtained for Part 1 of this lab are shown in the table below.
+1. The results obtained for Objective 1, Step 1 of this lab are shown in the table below.
 
-**Series Resistance Values**
-|Resistance (&Omega;)|Measured Voltage Drop (V)|
+**Verified Resistance Values**
+|Expected Resistance (k&Omega;)|Measured Resistance (k&Omega;)|
 |----------|----------|
-|1000|1.197|
-|2200|2.670|
-|5100|6.125|
+|1|0.983|
+|2.2|2.18|
+|5.1|5.025|
 
-The measured current through the resistors was 1.23mA
+2. The results obtained for Objective 2, Part 1 of this lab are shown in the table below.
+
+**Voltage Drop Across Resistors**
+|Resistance (k&Omega;)|Measured Voltage Drop (V)|
+|----------|----------|
+|1|1.200|
+|2.2|2.660|
+|5.1|6.138|
+
+The measured current through the resistors was 0.25mA. When all voltage drops were added together, the total voltage was found to be 9.998V.
    
-2. The results obtained for Part 2.1 of this lab are shown in the table below.
+3. The results obtained for Part 2.1 of this lab are shown in the table below.
 
 **Measured Currents**
 |Current Label|Current Measured (mA)|
 |----------|----------|
-|I<sub>1</sub>|1.83|
+|I<sub>1</sub>|1.77|
 |I<sub>2/3</sub>|0.18|
-|I<sub>4</sub>|0.00165<sup>***</sup>|
-|I<sub>5</sub>/I<sub>L</sub>|1.65|
+|I<sub>4</sub>|0.03<sup>***</sup>|
+|I<sub>5</sub>/I<sub>L</sub>|1.64|
 
-<sup>***</sup>Designates the value measured after switching the ammmeter to &mu;A
+<sup>***</sup>Designates the value measured after switching the ammeter to &mu;A
 
 
 3. The results obtained for part 2.2 of this lab are shown in the table below.
@@ -112,12 +164,27 @@ The measured current through the resistors was 1.23mA
 |I<sub>n</sub>|2.60mA|2.505mA|
 |R<sub>th</sub>|3745&Omega;|3799&Omega;|
 
-
-
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
+Answer every lab question in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+Are the measured currents in agreement with Kirchhoff’s Current Law?
+After constructing a circuit on the breadboard that included series and parallel resistors, we measured the current that flowed through each resistor to verify that our circuit complied with Kirchhoff’s Current Law. Kirchhoff’s Current Law states that the current entering a node must equal the current exiting the node. Thus, in the circuit below, I1will be equal to the sum of I2/3, I4, and I5. According to the data in our table, the current entering the node is 1.77 amps and the current exiting is 1.85 amps. The numbers are not exactly the same; however, our results are consistent with the _____.
+
+Discussion Question 2:
+Compare the measured values and the calculated values. Are these in agreement with 
+Kirchhoff’s Voltage Law?
+In the series-parallel circuit we measured the voltage across each resistor to verify Kirchhoff’s Voltage Law. Kirchhoff’s Voltage Law states that the total sum of all voltages in a closed loop circuit should be zero. Thus, the voltage across the power source, the 4.7 k&Omega; resistor, the 6.8 k&Omega; resistor, and the 15 k&Omega; resistor should sum to zero. _____________
+
+Discussion Question 3:
+Calculate the power delivered by the power supply and the power dissipated by every resistor. 
+Is the power delivered by the power supply equal to the total power dissipated?
+The equation for power is voltage multiplied by current. 
+
+Discussion Question 4:
+Using circuit analysis, calculate RTH, IN, and VTH, and compare them with
+the measured values. Are the calculated values in agreement with the measured values
+
+
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
@@ -128,3 +195,5 @@ Summarize what your aim was, what you did and what were the most important resul
 
 In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
 We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options 
+
+
