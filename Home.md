@@ -137,11 +137,11 @@ The objective of this week’s lab was to learn how to solder components onto a 
 
 11. To measure R<sub>TH</sub>/R<sub>N</sub> we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of the wire placed previously. The results was recorded in Table 7 in Test Results.
 
-12. To calculate V<sub>TH</sub>, we 
+12. To calculate V<sub>TH</sub>, we found the voltage drop at R1 and subtracted that from the source voltage. The remaining voltage is the voltage in each of the parallel pieces, which is the Thevenin Voltage.  
 
-13. To calculate I<sub>N</sub>, we _________
+13. To calculate R<sub>TH</sub>/R<sub>N</sub>, we took out the source and calculated the effective resistance from one end of the load to the other using the normal formulas for resistance (in series resistor add together, parallel is 1/R<sub>eq</sub>=1/R<sub>1</sub>+1/R<sub>2</sub>...).
 
-14. To calculate R<sub>TH</sub>/R<sub>N</sub>, we ___________
+14. To calculate I<sub>N</sub>, we used Ohm's law (V=IR) with the Thevenin Resistance and Thevenin Voltage calculated in the previous steps. 
 
 # Test Results
 1. The results obtained for Objective 1, Step 1 of this lab are shown in the table below.
