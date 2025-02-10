@@ -49,7 +49,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
   <em>Figure 5: Feeding solder in to the soldering iron</em>
 </p>
 - If the soldering iron has built up solder on it, we used the sponge at the base of the soldering station to wipe off the soldering iron.
-3. Connect the DC power supply to the open wire ends on the circuit. 
+3. Connect the DC power supply to the open wire ends on the circuit.
 4. Use the DMM to measure the voltage drop across each resistor. 
 5. Use the DMM to measure the current in the circuit. 
 6. We built the circuit shown in Figure 7 below. The circuit included 5 resistors (4.7k&Omega;, 6.8k&Omega;, 15k&Omega;, 220k&Omega;, and 2.2k&Omega;) and two wires. 
