@@ -33,6 +33,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 3: Tinning the soldering iron</em>
 </p>
+
 - We made contact with the side of the soldering iron and the component to be soldered, waiting a couple of seconds for the wire to heat up. This is shown in figure 4 below.
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Heating%20up%20resistor.jpg">
@@ -40,6 +41,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 4: Heating up the component wires</em>
 </p>
+
 - We then fed some solder in, and melted enough for the bead to drop around the wire. This is shown in Figure 5 below.
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Feeding%20wire%20to%20solder.jpg">
@@ -47,6 +49,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 5: Feeding solder in to the soldering iron</em>
 </p>
+
 - If the soldering iron has built up solder on it, we used the sponge at the base of the soldering station to wipe off the soldering iron.
 
 3. Connect the DC power supply to the open wire ends on the circuit.
