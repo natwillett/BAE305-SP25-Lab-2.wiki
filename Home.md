@@ -235,6 +235,7 @@ The equation for power is voltage multiplied by current. The power dissipated by
 * Resistor 3: P = (0.18 A)(3.783 V) = 0.43758 Watts
 * Resistor 4: P = (0.3 A)(3.783 V) = 0.11349 Watts
 * Resistor 5: P = (1.58 A)(3.783 V) = 5.97714 Watts
+
 The sum of the power dissipated by each resistor is 21.241 Watts which equals the power delivered by the power supply. This is consistent with power rules for circuits.
 
 
