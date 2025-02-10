@@ -229,8 +229,13 @@ In the series-parallel circuit we measured and calculated the voltage across eac
 **Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power dissipated?**
 
 The equation for power is voltage multiplied by current. The power dissipated by each component is as follows:
-* Power supply: P = (12 V)(1.77 A) = 21.24 Watts.
-* Resistor 1 is 14.514 Watts (1.77 A multiplied by 8.2 V). The power dissipated by resistor 2 is 0.19926 Watts (0.18 A times 2.431 V). The power dissipated by resistor 3 is 0.43758 Watts (0.18 A times 3.783 V). The power dissipated by resistor 4 is 0.11349 Watts (0.03 A times 3.783 V). The power dissipated by resistor 5 is 5.97714 Watts (1.58 A times 3.783 V). The sum of the power dissipated by each resistor is 21.241 Watts which equals the power delivered by the power supply. This is consistent with power rules for circuits.
+* Power supply: P = (1.77 A)(12 V) = 21.24 Watts
+* Resistor 1: P = (1.77 A)(8.2 V) = 14.514 Watts
+* Resistor 2: P = (0.18 A)(2.431 V) = 0.19926 Watts
+* Resistor 3: P = (0.18 A)(3.783 V) = 0.43758 Watts
+* Resistor 4: P = (0.3 A)(3.783 V) = 0.11349 Watts
+* Resistor 5: P = (1.58 A)(3.783 V) = 5.97714 Watts
+The sum of the power dissipated by each resistor is 21.241 Watts which equals the power delivered by the power supply. This is consistent with power rules for circuits.
 
 
 **Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?**
