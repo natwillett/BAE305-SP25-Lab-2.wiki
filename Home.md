@@ -12,7 +12,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 1. We built the circuit shown in Figure 1 below. The circuit included 3 resistors (1 k&Omega;, 2.2k&Omega;, and 5.1k&Omega;) and two wires. This circuit was built on a solder protoboard. The resistors were in this order in series. The layout of our board is shown below in Figure 2.
 - We pushed all components as far down into the protoboard as possible. This made soldering in the next step easier. 
 <p align="center">
-<img width=50% src="INSERT LINK">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Circuit%201.png">
 </p>
 <p align="center">
   <em>Figure 1: Circuit Diagram for Objective 1 Circuit</em>
