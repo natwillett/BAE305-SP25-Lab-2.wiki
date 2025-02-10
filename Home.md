@@ -5,7 +5,7 @@
 # Summary
 Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
-The objective of this week’s lab was to learn how to solder components onto a protoboard and validate laws and theorems that apply to circuits. To practice soldering, we constructed a simple series circuit that we then fused to the protoboard using the soldering station. We then measured the voltage drop through each resistor in our circuit to validify Kirchhoff's Voltage Law. Then, we built a circuit on a breadboard with series and parallel resistors. We used current and voltage measurements to validate Kirchhoff's Voltage Law, validate Kichhoff’s Current Law, and apply Thevenin’s and superposition theorems. Finally, we created a repository in GitHub to store the lab reports in a wiki. WHAT DID WE LEARN
+The objective of this week’s lab was to learn how to solder components onto a protoboard and validate laws and theorems that apply to circuits. To practice soldering, we constructed a simple series circuit that we then fused to the protoboard using the soldering station. We then measured the voltage drop through each resistor in our circuit to validify Kirchhoff's Voltage Law. Then, we built a circuit on a breadboard with series and parallel resistors. We used current and voltage measurements to validate Kirchhoff's Voltage Law, validate Kichhoff’s Current Law, and apply Thevenin’s and superposition theorems. Finally, we created a repository in GitHub to store the lab reports in a wiki. From this lab, we learned ___________.
 
 # Materials
 8 Resistors (1k&Omega;, 2.2k&Omega; (2), 5.1k&Omega;, 4.7k&Omega;, 6.8k&Omega;, 15k&Omega; 220k&Omega;), Small piece of solder, solder protoboard
@@ -67,13 +67,20 @@ The objective of this week’s lab was to learn how to solder components onto a 
   <em>Figure 8: Circuit 2 connected to power</em>
 </p>
 8. Measure the current through all the resistors in the circuit.
-- to measure the current, the ammeter was placed in series with the circuit element. To do this, we removed one leg of the resistor and connected our DMM to that leg and in the spot where the resistor was initially connected. 
 9. Measure the voltage across all the resistors in the circuit. 
 - to do this, the voltmeter was placed in parallel with the circuit element. 
 10. Remove R<sub>5</sub> (2.2k&Omega;) from the circuit. 
 11. Use the DMM to measure I<sub>N</sub>. 
 -to measure I<sub>N</sub>, connect the DMM to the terminals of R<sub>4</sub> (220k&Omega;).
-12. We 
+12. We removed the DC Power Supply connections from the circuit and replaced them with one wire in the same locations on the breadboard. This new circuit is shown in Figure X below. 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Parallel%20with%20no%20power%20supply.JPG">
+</p>
+<p align="center">
+  <em>Figure 9: Circuit 2 with wire replacement</em>
+</p>
+13. Use the DMM to measure the resistance in the circuit.
+
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -83,7 +90,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 # Test Procedures
 1. To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 2. To measure the capacitance of the capacitor we used the DMM in mode X.
-1. To verify the resistor values, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of a resistor. This is shown in Figure X below.
+1. To verify the resistor values in Objective 1, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of a resistor. This is shown in Figure X below.
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Measuring%20resistors.JPG">
 </p>
@@ -99,7 +106,14 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure X: Measuring current in the series circuit</em>
 </p>
-4. 
+4. To verify the second set of resistor values in Objective 2, Part 2.1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The set up for this verification was discussed in step 1 of the test procedures. 
+5. To verify that the DCPS was within 0.1 V of the stated voltage, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to the clips from the power supply.
+6. To measure the current in the circuit, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps.
+- to measure the current, the ammeter was placed in series with the circuit element. To do this, we removed one leg of the resistor and connected our DMM to that leg and in the spot where the resistor was initially connected. These values were recorded in Table X.
+7. To measure the voltage drop across each resistor in Objective 2, Part 2.2, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with the component we were trying to measure. 
+8. To calculate the expected voltage drop across each resistor, we used Ohm’s Law, or V=IR. We multiplied the measured resistance by the measured voltage from step 6.
+9. To measure V<sub>TH</sub> in Objective 2, Part 2.3, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with R<sub>4</sub>. 
+10. To measure I<sub>N</sub>, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps, and the leads were connected to the terminals of R<sub>4</sub>, acting as a short circuit at the load terminals. 
 
 # Test Results
 1. The results obtained for Objective 1, Step 1 of this lab are shown in the table below.
@@ -168,22 +182,31 @@ The measured current through the resistors was 0.25mA. When all voltage drops we
 Answer every lab question in this section. You should do it within a written paragraph like the next one.
 
 Are the measured currents in agreement with Kirchhoff’s Current Law?
-After constructing a circuit on the breadboard that included series and parallel resistors, we measured the current that flowed through each resistor to verify that our circuit complied with Kirchhoff’s Current Law. Kirchhoff’s Current Law states that the current entering a node must equal the current exiting the node. Thus, in the circuit below, I1will be equal to the sum of I2/3, I4, and I5. According to the data in our table, the current entering the node is 1.77 amps and the current exiting is 1.85 amps. The numbers are not exactly the same; however, our results are consistent with the _____.
+After constructing a circuit on the breadboard that included series and parallel resistors, we measured the current that flowed through each resistor to verify that our circuit complied with Kirchhoff’s Current Law. Kirchhoff’s Current Law states that the current entering a node must equal the current exiting the node. Thus, in the circuit below, I1will be equal to the sum of I2/3, I4, and I5. According to the data in our table, the current entering the node is 1.77 amps and the current exiting is 1.79 amps. The small difference in numbers is likely due to equipment measurement error???????????. Overall, our results are consistent with Kirchhoff’s Current Law.
 
 Discussion Question 2:
 Compare the measured values and the calculated values. Are these in agreement with 
 Kirchhoff’s Voltage Law?
-In the series-parallel circuit we measured the voltage across each resistor to verify Kirchhoff’s Voltage Law. Kirchhoff’s Voltage Law states that the total sum of all voltages in a closed loop circuit should be zero. Thus, the voltage across the power source, the 4.7 k&Omega; resistor, the 6.8 k&Omega; resistor, and the 15 k&Omega; resistor should sum to zero. _____________
+In the series-parallel circuit we measured and calculated the voltage across each resistor to verify Kirchhoff’s Voltage Law. Kirchhoff’s Voltage Law states that the total sum of all voltages in a closed loop circuit should be zero. Thus, the voltage across the power source, the 4.7 k&Omega; resistor, the 6.8 k&Omega; resistor, and the 15 k&Omega; resistor should sum to zero. The voltage source should be equal to the voltage drop across the resistors. From table ___________, V1, V2, and V3 should sum to approximately 12 V. The measured values sum to 11.783 V and the calculated values sum to 12.1199 V. These are very close to 12 V, which is an ideal value that does not account for internal resistance in the voltage source. The measured value is more accurate since it is smaller than the ideal voltage. _________
 
 Discussion Question 3:
 Calculate the power delivered by the power supply and the power dissipated by every resistor. 
 Is the power delivered by the power supply equal to the total power dissipated?
-The equation for power is voltage multiplied by current. 
+The equation for power is voltage multiplied by current. For the power supply, this would be equal
+to 12 volts times 1.77 amps (I1) which is 21.24 Watts. The power dissipated by resistor 1 is 
+14.514 Watts (1.77 amps multiplied by 8.2 volts). The power dissipated by resistor 2 is 
+0.19926 Watts (0.18 amps times 2.431 volts). The power dissipated by resistor 3 is 
+0.43758 Watts (0.18 amps times 3.783 volts). The power dissipated by resistor 4 is 
+0.11349 Watts (0.03 amps times 3.783 volts). The power dissipated by resistor 5 is 
+5.97714 Watts (1.58 amps times 3.783 volts). The sum of the power dissipated by each
+resistor is 21.241 Watts which equals the power delivered by the power supply.
 
 Discussion Question 4:
 Using circuit analysis, calculate RTH, IN, and VTH, and compare them with
 the measured values. Are the calculated values in agreement with the measured values
-
+As seen in table ______, the calculated values were very close to the measured values. The
+Thevenin resistance only differed by _____, the Norton Current differed by ___, and the 
+Thevenin voltage differed by ____. This proved that _______.
 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
@@ -193,7 +216,4 @@ Think about the lab exercises and make any interesting observation or analysis i
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options 
-
-
+Overall, the aim of this lab was learning soldering techniques and theorems that are essential in DC circuits. There was a learning curve involved with soldering, but we eventually determined that soldering is best done by ____. It is also crucial to double check that you are soldering the correct component to the correct location. We made the mistake of soldering a short circuit by connecting two ends of our circuit to power.
