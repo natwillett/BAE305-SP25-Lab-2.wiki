@@ -25,6 +25,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 2: Protoboard before soldering</em>
 </p>
+
 2. We soldered the resistors and two wires to a solder protoboard.
 - We set the temperature of the soldering iron to 525 &deg;C.
 - We tinned the soldering iron. This is shown in Figure 3 below. 
@@ -49,9 +50,13 @@ The objective of this week’s lab was to learn how to solder components onto a 
   <em>Figure 5: Feeding solder in to the soldering iron</em>
 </p>
 - If the soldering iron has built up solder on it, we used the sponge at the base of the soldering station to wipe off the soldering iron.
+
 3. Connect the DC power supply to the open wire ends on the circuit.
+
 4. Use the DMM to measure the voltage drop across each resistor. 
+
 5. Use the DMM to measure the current in the circuit. 
+
 6. We built the circuit shown in Figure 7 below. The circuit included 5 resistors (4.7k&Omega;, 6.8k&Omega;, 15k&Omega;, 220k&Omega;, and 2.2k&Omega;) and two wires. 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Circuit%20Diagram%202.png">
@@ -59,6 +64,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 7: Circuit diagram 2</em>
 </p>
+
 7. Connect the circuit shown above to the DC power supply. This connection is shown in Figure 8 below.
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Parallel%20circuit.JPG">
@@ -66,12 +72,17 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 8: Circuit 2 connected to power</em>
 </p>
+
 8. Measure the current through all the resistors in the circuit.
+
 9. Measure the voltage across all the resistors in the circuit. 
 - to do this, the voltmeter was placed in parallel with the circuit element. 
+
 10. Remove R<sub>5</sub> (2.2k&Omega;) from the circuit. 
+
 11. Use the DMM to measure I<sub>N</sub>. 
 -to measure I<sub>N</sub>, connect the DMM to the terminals of R<sub>4</sub> (220k&Omega;).
+
 12. We removed the DC Power Supply connections from the circuit and replaced them with one wire in the same locations on the breadboard. This new circuit is shown in Figure 9 below. 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Parallel%20with%20no%20power%20supply.JPG">
@@ -79,6 +90,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 9: Circuit 2 with wire replacement</em>
 </p>
+
 13. Use the DMM to measure the resistance in the circuit.
 
 
