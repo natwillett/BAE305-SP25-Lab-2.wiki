@@ -35,14 +35,14 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 3: Tinning the soldering iron</em>
 </p>
-- We made contact with the side of the soldering iron and the component to be soldered, waiting a couple of seconds for the wire to heat up. 
+- We made contact with the side of the soldering iron and the component to be soldered, waiting a couple of seconds for the wire to heat up. This is shown in figure 4 below.
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Heating%20up%20resistor.jpg">
 </p>
 <p align="center">
   <em>Figure 4: Heating up the component wires</em>
 </p>
-- We then fed some solder in, and melted enough for the bead to drop around the wire. Below is a picture.
+- We then fed some solder in, and melted enough for the bead to drop around the wire. This is shown in Figure 5 below.
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Feeding%20wire%20to%20solder.jpg">
 </p>
@@ -100,14 +100,16 @@ The objective of this week’s lab was to learn how to solder components onto a 
 3. Soldering station
 
 # Test Procedures
-1. To verify the resistor values in Objective 1, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of a resistor. This is shown in Figure 10 below.
+1. To verify the resistor values in Objective 1, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of a resistor. This is shown in Figure 10 below, and the results of this verification were recorded in Table 1 in Test Results.
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Measuring%20resistors.JPG">
 </p>
 <p align="center">
   <em>Figure 10: Verifying resistance values</em>
 </p>
-2. To measure the voltage drop across each resistor in Objective 2, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with the component we were trying to measure. 
+
+2. To measure the voltage drop across each resistor in Objective 2, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with the component we were trying to measure. The results were recorded in Table 2 in Test Results.
+
 3. To measure the current in the circuit, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps.
 - to measure the current going through a component, we connected the ammeter (or DMM) in series with the component. This means we had to interrupt the flow of the circuit, so we disconnected one of the clamps connecting the power supply to the wire and connected our DMM to the wire and the other clamp we disconnected from the power supply. This is shown in Figure 11 below. 
 <p align="center">
@@ -116,14 +118,29 @@ The objective of this week’s lab was to learn how to solder components onto a 
 <p align="center">
   <em>Figure 11: Measuring current in the series circuit</em>
 </p>
-4. To verify the second set of resistor values in Objective 2, Part 2.1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The set up for this verification was discussed in step 1 of the test procedures. 
-5. To verify that the DCPS was within 0.1 V of the stated voltage, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to the clips from the power supply.
-6. To measure the current in the circuit, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps.
-- to measure the current, the ammeter was placed in series with the circuit element. To do this, we removed one leg of the resistor and connected our DMM to that leg and in the spot where the resistor was initially connected. These values were recorded in Table X.
-7. To measure the voltage drop across each resistor in Objective 2, Part 2.2, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with the component we were trying to measure. 
+
+4. To verify the second set of resistor values in Objective 2, Part 2.1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The set up for this verification was discussed in step 1 of the test procedures. The results were recorded in Table 3 in Test Results. 
+
+5. To verify that the DCPS was within 0.1 V of the stated voltage, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to the clips from the power supply. 
+
+6. To measure the currents in each component in the circuit, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps. The results are shown in Table 4 in Test Results. 
+- to measure the current, the ammeter was placed in series with the circuit element. To do this, we removed one leg of the resistor and connected our DMM to that leg and in the spot where the resistor was initially connected. 
+
+7. To measure the voltage drop across each resistor in Objective 2, Part 2.2, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with the component we were trying to measure. The results were recorded in Table 5 in Test Results.
+
 8. To calculate the expected voltage drop across each resistor, we used Ohm’s Law, or V=IR. We multiplied the measured resistance by the measured voltage from step 6.
-9. To measure V<sub>TH</sub> in Objective 2, Part 2.3, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with R<sub>4</sub>. 
-10. To measure I<sub>N</sub>, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps, and the leads were connected to the terminals of R<sub>4</sub>, acting as a short circuit at the load terminals. 
+
+9. To measure V<sub>TH</sub> in Objective 2, Part 2.3, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with R<sub>4</sub>. The result was recorded in Table 7 in Test Results.
+
+10. To measure I<sub>N</sub>, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps, and the leads were connected to the terminals of R<sub>4</sub>, acting as a short circuit at the load terminals. The result was recorded in Table 7 in Test Results.
+
+11. To measure R<sub>TH</sub>/R<sub>N</sub> we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of the wire placed previously. The results was recorded in Table 7 in Test Results.
+
+12. To calculate V<sub>TH</sub>, we ___________
+
+13. To calculate I<sub>N</sub>, we _________
+
+14. To calculate R<sub>TH</sub>/R<sub>N</sub>, we ___________
 
 # Test Results
 1. The results obtained for Objective 1, Step 1 of this lab are shown in the table below.
