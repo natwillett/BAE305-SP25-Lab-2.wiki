@@ -228,14 +228,8 @@ The equation for power is voltage multiplied by current. For the power supply, t
 
 **Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?**
 
-As seen in table ______, the calculated values were very close to the measured values. The
-Thevenin resistance only differed by _____, the Norton Current differed by ___, and the 
-Thevenin voltage differed by ____. This proved that _______.
+As seen in table ______, the calculated values were very close to the measured values. The Thevenin resistance only differed by 0.032 &Omega;, the Norton Current differed by 0.03 Amps, and the Thevenin voltage differed by 0.03 Volts. This proved that the calculated vales were in agreement with the measured value. The small difference in numbers is likely due to ________________.
 
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
-Overall, the aim of this lab was learning soldering techniques and theorems that are essential in DC circuits. There was a learning curve involved with soldering, but we eventually determined that soldering is best done by ____. It is also crucial to double check that you are soldering the correct component to the correct location. We made the mistake of soldering a short circuit by connecting two ends of our circuit to power.
+Overall, the aim of this lab was learning soldering techniques and theorems that are essential in DC circuits. There was a learning curve involved with soldering, but we eventually determined that soldering is best done by ____. It is also crucial to double check that you are soldering the correct component to the correct location. We made the mistake of soldering a short circuit by connecting two ends of our circuit to power. Using a series and a series-parallel circuit, we were able to practice measuring resistance, current, and voltage. We learned that to measure resistance, you place the leads of the Fluke DMM on the leads of the resistor. To measure current, you must interrupt current flow by removing one of the components leads from your breadboard. To measure voltage, you simply place the leads of the Fluke DMM in parallel to the element you are measuring. From the measurements we gathered in this lab, we verified theorems and laws that are crucial for studying DC circuits. One was Kirchhoff's Current Law. ____________ The next law was Kirchhoff's Voltage Law. __________ POWER __________________ Thevenin voltage, thevenin resistance, and norton current
