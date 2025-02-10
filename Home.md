@@ -137,7 +137,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 
 11. To measure R<sub>TH</sub>/R<sub>N</sub> we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of the wire placed previously. The results was recorded in Table 7 in Test Results.
 
-12. To calculate V<sub>TH</sub>, we ___________
+12. To calculate V<sub>TH</sub>, we 
 
 13. To calculate I<sub>N</sub>, we _________
 
@@ -194,6 +194,7 @@ The measured current through the resistors was 0.25mA. When all voltage drops we
 |V<sub>2</sub>|1.107|1.206|
 |V<sub>3</sub>|2.431|2.648|
 |V<sub>4</sub>|3.783|3.430|
+
 
 **Table 6: Power Calculations**
 |Circuit Element|Calculated Power(mW)|
