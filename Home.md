@@ -83,7 +83,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 
 11. Use the DMM to measure I<sub>N</sub>. 
 
--to measure I<sub>N</sub>, connect the DMM to the terminals of R<sub>4</sub> (220k&Omega;).
+- to measure I<sub>N</sub>, connect the DMM to the terminals of R<sub>4</sub> (220k&Omega;).
 
 12. We removed the DC Power Supply connections from the circuit and replaced them with one wire in the same locations on the breadboard. This new circuit is shown in Figure 9 below. 
 <p align="center">
