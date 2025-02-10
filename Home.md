@@ -72,7 +72,7 @@ The objective of this week’s lab was to learn how to solder components onto a 
 10. Remove R<sub>5</sub> (2.2k&Omega;) from the circuit. 
 11. Use the DMM to measure I<sub>N</sub>. 
 -to measure I<sub>N</sub>, connect the DMM to the terminals of R<sub>4</sub> (220k&Omega;).
-12. We removed the DC Power Supply connections from the circuit and replaced them with one wire in the same locations on the breadboard. This new circuit is shown in Figure X below. 
+12. We removed the DC Power Supply connections from the circuit and replaced them with one wire in the same locations on the breadboard. This new circuit is shown in Figure 9 below. 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Parallel%20with%20no%20power%20supply.JPG">
 </p>
@@ -88,23 +88,21 @@ The objective of this week’s lab was to learn how to solder components onto a 
 3. Soldering station
 
 # Test Procedures
-1. To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-2. To measure the capacitance of the capacitor we used the DMM in mode X.
-1. To verify the resistor values in Objective 1, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of a resistor. This is shown in Figure X below.
+1. To verify the resistor values in Objective 1, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure &Omega;, and a lead was placed on each end of a resistor. This is shown in Figure 10 below.
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Measuring%20resistors.JPG">
 </p>
 <p align="center">
-  <em>Figure X: Verifying resistance values</em>
+  <em>Figure 10: Verifying resistance values</em>
 </p>
 2. To measure the voltage drop across each resistor in Objective 2, Part 1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected in parallel with the component we were trying to measure. 
 3. To measure the current in the circuit, we placed the DMM leads into the COM port and the mA&mu;A port. The DMM was set to measure Amps.
-- to measure the current going through a component, we connected the ammeter (or DMM) in series with the component. This means we had to interrupt the flow of the circuit, so we disconnected one of the clamps connecting the power supply to the wire and connected our DMM to the wire and the other clamp we disconnected from the power supply. This is shown in Figure X below. 
+- to measure the current going through a component, we connected the ammeter (or DMM) in series with the component. This means we had to interrupt the flow of the circuit, so we disconnected one of the clamps connecting the power supply to the wire and connected our DMM to the wire and the other clamp we disconnected from the power supply. This is shown in Figure 11 below. 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-2/blob/main/Connecting%20solder%20board%20to%20power%20supply.JPG">
 </p>
 <p align="center">
-  <em>Figure X: Measuring current in the series circuit</em>
+  <em>Figure 11: Measuring current in the series circuit</em>
 </p>
 4. To verify the second set of resistor values in Objective 2, Part 2.1, we placed the DMM leads into the COM port and the V&Omega;m-A port. The set up for this verification was discussed in step 1 of the test procedures. 
 5. To verify that the DCPS was within 0.1 V of the stated voltage, we placed the DMM leads into the COM port and the V&Omega;m-A port. The DMM was set to measure DC Voltage, and the leads were connected to the clips from the power supply.
@@ -118,16 +116,16 @@ The objective of this week’s lab was to learn how to solder components onto a 
 # Test Results
 1. The results obtained for Objective 1, Step 1 of this lab are shown in the table below.
 
-**Verified Resistance Values**
-|Expected Resistance (k&Omega;)|Measured Resistance (k&Omega;)|
-|----------|----------|
-|1|0.983|
-|2.2|2.18|
-|5.1|5.025|
+**Table 1: Verified Resistance Values**
+|Resistor Number|Expected Resistance (k&Omega;)|Measured Resistance (k&Omega;)|
+|----------|----------|----------|
+|Resistor 1|1|0.983|
+|Resistor 2|2.2|2.18|
+|Resistor 3|5.1|5.025|
 
 2. The results obtained for Objective 2, Part 1 of this lab are shown in the table below.
 
-**Voltage Drop Across Resistors**
+**Table 2: Voltage Drop Across Resistors**
 |Resistance (k&Omega;)|Measured Voltage Drop (V)|
 |----------|----------|
 |1|1.200|
@@ -135,32 +133,39 @@ The objective of this week’s lab was to learn how to solder components onto a 
 |5.1|6.138|
 
 The measured current through the resistors was 0.25mA. When all voltage drops were added together, the total voltage was found to be 9.998V.
-   
-3. The results obtained for Part 2.1 of this lab are shown in the table below.
 
-**Measured Currents**
+3. The resistor verification results obtained for Part 2.1 of this lab are shown in the table below. 
+
+**Table 3: Verified Resistance Values**
+|Resistor Number|Expected Resistance (k&Omega;)|Measured Resistance (k&Omega;)|
+|----------|----------|----------|
+|Resistor 1|4.7|4.67|
+|Resistor 2|6.8|6.7|
+|Resistor 3|15|14.71|
+|Resistor 4|220|218.6|
+|Resistor 5|2.2|2.174|
+
+4. The results obtained for Part 2.1 of this lab are shown in the table below.
+
+**Table 4: Measured Currents**
 |Current Label|Current Measured (mA)|
 |----------|----------|
 |I<sub>1</sub>|1.77|
 |I<sub>2/3</sub>|0.18|
-|I<sub>4</sub>|0.03<sup>***</sup>|
+|I<sub>4</sub>|0.03|
 |I<sub>5</sub>/I<sub>L</sub>|1.64|
 
-<sup>***</sup>Designates the value measured after switching the ammeter to &mu;A
+5. The results obtained for part 2.2 of this lab are shown in the table below.
 
-
-3. The results obtained for part 2.2 of this lab are shown in the table below.
-
-**Voltage Comparisons**
+**Table 5: Voltage Comparisons**
 |Voltage|Measured Voltage (V)|Calculated Voltage(V)|
 |-----------|----------|----------|
-|V<sub>1</sub>|8.43|8.601|
-|V<sub>2</sub>|3.555|3.924|
-|V<sub>3</sub>|3.555|3.608|
-|V<sub>4</sub>|3.555|3.63|
+|V<sub>1</sub>|8.200|8.266|
+|V<sub>2</sub>|1.107|1.206|
+|V<sub>3</sub>|2.431|2.648|
+|V<sub>4</sub>|3.783|3.430|
 
-
-**Power Calculations**
+**Table 6: Power Calculations**
 |Circuit Element|Calculated Power(mW)|
 |----------|----------|
 |Source|2.196|
@@ -169,9 +174,9 @@ The measured current through the resistors was 0.25mA. When all voltage drops we
 |R<sub>4</sub>|0.05830|
 |R<sub>5</sub>|5.865|
 
-4. The results obtained for part 2.3 of this lab are shown in the table below.
+6. The results obtained for part 2.3 of this lab are shown in the table below.
 
-**Thevenin & Norton Equivalents**
+**Table 7: Thevenin & Norton Equivalents**
 ||Measured Value|Calculated Value|
 |----------|----------|----------|
 |V<sub>th</sub>|9.69V|9.518V|
