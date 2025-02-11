@@ -184,7 +184,7 @@ The measured current through the resistors was 0.25mA. When all voltage drops we
 |I<sub>1</sub>|1.77|
 |I<sub>2/3</sub>|0.18|
 |I<sub>4</sub>|0.03|
-|I<sub>5</sub>/I<sub>L</sub>|1.64|
+|I<sub>5</sub>/I<sub>L</sub>|1.58|
 
 5. The results obtained for part 2.2 of this lab are shown in the table below.
 
